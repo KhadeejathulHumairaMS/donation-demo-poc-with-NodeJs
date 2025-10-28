@@ -1,0 +1,173 @@
+{
+  "LandingPage": {
+    "title": " Welcome to Prof. Khan’s Academy",
+    "description": "Empowering students with clarity, confidence, and excellence in learning."
+  },
+  "HomePage":{
+    "title":"Learn Anytime, Anywhere with Prof. Khan",
+    "description":"Master complex subjects with simple explanations. Live interactive classes, recorded sessions, and personal doubt-solving.",
+    "join_btn":"Join a Class Now",
+    "about_title":"Meet Your Mentor",
+    "about_description":"With over 10 years of teaching experience, Prof.Khan has helped hundreds of students excel in competitive exams and college subjects. Known for simplifying tough concepts and making learning fun and engaging.",
+    "course_title":"Courses You Can Enroll In",
+    "course_description":" Learn Maths from basics to advanced, with real-world examples and personalized help.",
+    "testimonal_title":"What Students Say",
+    "final":"Ready to Learn from the Best?",
+    "final_decs":"Spots are limited. Book your free trial class today!",
+    "final_btn":"Book a Free Trial"
+  },
+  "Footer":{
+    "section_1":"About",
+    "section_3":"Quick Links",
+    "section_4":"Get in Touch",
+    "about_details":"Saqaya is a digital platform empowering non-profit organizations to share their missions and receive donations with ease.",
+    "email":"saqaya@example.com",
+    "phone":"+966 1234 5678",
+    "address":"123 Saqaya Street, Riyadh, Saudi Arabia"
+  },
+  "About":{
+    "section_1_h":"Meet Prof.Khan",
+    "section_1_p":"Inspiring minds, simplifying concepts, and building confident learners for over a decade.",
+    "section_2_h":"Passionate About Teaching",
+    "section_2_p":"With 10+ years of experience in teaching Mathematics, Physics, and Computer Science, Prof.Khan is a dedicated educator known for breaking down tough concepts into digestible, enjoyable lessons.",
+    "section_2_p1":"From school toppers to JEE/NEET aspirants, students have consistently excelled under his mentorship. Whether it's exam prep or conceptual clarity — the focus is always student success.",
+    "join_btn":"Book a Trial Session"
+  },
+  "FAQPage":{
+    "section_1_h":"Frequently Asked Questions",
+    "section_2_p":"Got questions? Here are the most common ones our students ask.",
+    "section_3_h":"Still have questions?",
+    "section_3_p":"We’re here to help. Reach out any time.",
+    "section_3_btn":"Contact Us"
+  },
+  "RightSide":{
+    "section_1_h":"Message Me",
+    "name_lable":"Name",
+    "name_placeholder":"Enter your full name",
+    "name_error":"Name is required",
+    "email_lable":"Email ID",
+    "email_placeholder":"Enter your email",
+    "email_error":"Invalid email format",
+    "message_lable":"Message",
+    "message_placeholder":"Enter your message or query here",
+    "message_error":"Message is required",
+    "send_btn":"Send Message"
+  },
+  "Login":{
+    "title":"Login",
+    "email_label":"Email ID",
+    "email_placeholder":"Enter your email",
+    "email_required":"Email is required",
+    "email_invalid":"Invalid email format",
+    "password_label":"Password",
+    "password_placeholder":"Enter your password",
+    "password_required":"Password is required",
+    "password_invalid":"Password must be at least 6 characters",
+    "login_btn":"Login",
+    "login_failed":"Login failed. Please check your credentials.",
+    "forgot_password":"Forgot Password?",
+    "create_account":"Create an Account",
+    "close": "Close"
+  },
+  "SignUp": {
+  "title": "Sign Up",
+  "name_label": "Username",
+  "name_placeholder": "Enter your full name",
+  "name_required": "Name is required",
+  "email_label": "Email Address",
+  "email_placeholder": "Enter your email",
+  "email_required": "Email is required",
+  "email_invalid": "Invalid email format",
+  "mobile_label": "Mobile Number",
+  "mobile_placeholder": "Enter your mobile number",
+  "mobile_required": "Mobile number is required",
+  "mobile_invalid": "Enter a valid 10-digit number",
+  "role_label": "Type of User",
+  "role_required": "Role is required",
+    "role_options": {
+        "select": "Choose your role",
+        "ngo": "NGO",
+        "donar": "donar"
+    },
+  "password_label": "Password",
+  "password_placeholder": "Enter your password",
+  "password_required": "Password is required",
+  "password_invalid": "Password must be at least 6 characters",
+  "confirm_password_label": "Confirm Password",
+  "confirm_password_placeholder": "Confirm your password",
+  "confirm_password_required": "Please confirm your password",
+  "confirm_password_not_match": "Passwords do not match",
+  "signup_btn": "Sign Up",
+  "signup_success": "Successfully submitted data",
+  "redirect_to_login": "Redirecting to otp page..."
+},
+"ForgotPassword": {
+  "title": "Forgot Password",
+  "email_label": "Email Address",
+  "email_placeholder": "Enter your email",
+  "email_required": "Email is required",
+  "email_invalid": "Invalid email format",
+  "password_label": "New Password",
+  "password_placeholder": "Enter your new password",
+  "password_required": "Password is required",
+  "password_invalid": "Password must be at least 6 characters",
+  "confirm_password_label": "Confirm Password",
+  "confirm_password_placeholder": "Confirm your password",
+  "confirm_password_required": "Please confirm your password",
+  "confirm_password_not_match": "Passwords do not match",
+  "reset_btn": "Reset Password"
+},
+"Navbar": {
+  "logout": "Logout"
+},
+"SideBarNav": {
+  "logout": "Logout"
+},
+"RegisterNGOPage": {
+  "title": "Register Your NGO",
+  "name_label": "NGO Name",
+  "name_placeholder": "Enter NGO name",
+  "name_required": "NGO name is required",
+  "acronym": "Acronym",
+  "acronym_placeholder": "Enter NGO acronym",
+  "acronym_required": "Acronym is required",
+  "mobile_number_label": "Mobile Number",
+  "mobile_number_placeholder": "Enter NGO mobile number",
+  "mobile_number_required": "Mobile number is required",
+  "mobile_number_invalid": "Enter a valid 10-digit number",
+  "type_lable": "NGO Type",
+  "type_required": "NGO type is required",
+  "type_options": {
+    "select": "Select NGO type",
+    "education": "Education",
+    "healthcare": "Healthcare",
+    "environment": "Environment",
+    "community_development": "Community Development"
+  },
+  "activity_label": "Activity Type",
+  "activity_required": "Activity  is required",
+  "activity_options": {
+    "select": "Select activity type",
+    "education": "Education",
+    "healthcare": "Healthcare",
+    "environment": "Environment",
+    "poverty_relief": "Poverty Relief",
+    "animal_welfare": "Animal Welfare"
+  },
+  "type_other": "Other",
+  "ngo_webite": "NGO Website Link",
+  "website_placeholder": "Enter NGO website link",
+  "website_required": "Website link is required",
+  "social_media": "Social Media Page",
+  "social_media_placeholder": " Enter either instagram or Facebook page link",
+  "social_media_required": "Instagram page link is required",
+  "city_label": "City",
+  "city_placeholder": "Enter NGO city",
+  "city_required": "City is required",
+  "submit_btn": "Submit",
+  "success_message": "NGO registered successfully!",
+  "error_message": "Failed to register NGO. Please try again."
+}
+
+
+}

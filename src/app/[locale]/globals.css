@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+--mantis: #7bc950ff;
+--maize: #F2EA77ff;
+--royal-blue-web-color: #2563EBff;
+--federal-blue: #03045eff;
+--light-cyan: #caf0f8ff;
+--dark-cyan: #90e0efff;}
+
+@theme  {
+  --color-primary: var(--federal-blue);
+  --color-button: var(--royal-blue-web-color);
+  --color-hover: var(--light-cyan);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+
+body {
+ 
+  color: var(--blush);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+  }
+  @keyframes slideIn {
+    from { width: 0; }
+    to { width: 6rem; }
+  }
+  @keyframes gradientText {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }

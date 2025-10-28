@@ -1,0 +1,174 @@
+{
+  "LandingPage": {
+    "title": "مرحبًا بكم في أكاديمية الأستاذ خان",
+    "description": "تمكين الطلاب بالوضوح والثقة والتميز في التعلم."
+  },
+  "HomePage": {
+    "title": "تعلم في أي وقت ومن أي مكان مع الأستاذ خان",
+    "description": "أتقن المواد المعقدة من خلال شروحات بسيطة. دروس تفاعلية مباشرة، جلسات مسجلة، وحل شخصي للاستفسارات.",
+    "join_btn": "انضم إلى فصل الآن",
+    "about_title": "تعرف على مرشدك",
+    "about_description": "بخبرة تزيد عن 10 سنوات في التدريس، ساعد الأستاذ خان مئات الطلاب على التفوق في الامتحانات التنافسية والمواد الجامعية. معروف بتبسيط المفاهيم الصعبة وجعل التعلم ممتعًا وجذابًا.",
+    "course_title": "الدورات التي يمكنك التسجيل فيها",
+    "course_description": "تعلم {course} من الأساسيات إلى المتقدم، مع أمثلة واقعية ومساعدة شخصية.",
+    "testimonal_title": "ماذا يقول الطلاب",
+    "final": "هل أنت مستعد للتعلم من الأفضل؟",
+    "final_decs": "الأماكن محدودة. احجز حصتك التجريبية المجانية اليوم!",
+    "final_btn": "احجز تجربة مجانية"
+  },
+  "Footer": {
+     "section_1": "من نحن",
+  "section_3": "روابط سريعة",
+  "section_4": "تواصل معنا",
+  "about_details": "سقيا هي منصة رقمية تمكّن المنظمات غير الربحية من مشاركة رسالتها واستقبال التبرعات بسهولة.",
+  "email": "saqaya@example.com",
+  "phone": "+966 1234 5678",
+  "address": " 123 شارع سقيا، الرياض، المملكة العربية السعودية"
+  },
+   "About": {
+    "section_1_h": "تعرف على البروفيسور خان",
+    "section_1_p": "إلهام العقول، تبسيط المفاهيم، وبناء متعلمين واثقين لأكثر من عقد.",
+    "section_2_h": "شغوف بالتدريس",
+    "section_2_p": "بخبرة تزيد عن 10 سنوات في تدريس الرياضيات والفيزياء وعلوم الحاسوب، يُعرف البروفيسور خان بقدرته على تبسيط المفاهيم المعقدة وتحويلها إلى دروس ممتعة وسهلة الفهم.",
+    "section_2_p1": "من المتفوقين في المدارس إلى طلاب ، حقق الطلاب نجاحًا مستمرًا تحت إشرافه. سواء كان التحضير للامتحانات أو توضيح المفاهيم — يظل التركيز دائمًا على نجاح الطالب.",
+    "join_btn": "احجز جلسة تجريبية"
+  },
+   "FAQPage": {
+    "section_1_h": "الأسئلة الشائعة",
+    "section_2_p": "هل لديك أسئلة؟ إليك أكثر الأسئلة التي يطرحها طلابنا.",
+    "section_3_h": "هل لا تزال لديك أسئلة؟",
+    "section_3_p": "نحن هنا لمساعدتك. لا تتردد في التواصل معنا في أي وقت.",
+    "section_3_btn": "اتصل بنا"
+  },
+   "RightSide": {
+    "section_1_h": "راسلني",
+    "name_lable": "الاسم",
+    "name_placeholder": "أدخل اسمك الكامل",
+    "name_error": "الاسم مطلوب",
+    "email_lable": "البريد الإلكتروني",
+    "email_placeholder": "أدخل بريدك الإلكتروني",
+    "email_error": "تنسيق البريد الإلكتروني غير صالح",
+    "message_lable": "الرسالة",
+    "message_placeholder": "أدخل رسالتك أو استفسارك هنا",
+    "message_error": "الرسالة مطلوبة",
+    "send_btn":"إرسال رسالة"
+  },
+"Login": {
+    "title": "تسجيل الدخول",
+    "email_label": "البريد الإلكتروني",
+    "email_placeholder": "أدخل بريدك الإلكتروني",
+    "email_required": "البريد الإلكتروني مطلوب",
+    "email_invalid": "تنسيق البريد الإلكتروني غير صالح",
+    "password_label": "كلمة المرور",
+    "password_placeholder": "أدخل كلمة المرور الخاصة بك",
+    "password_required": "كلمة المرور مطلوبة",
+    "password_invalid": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل",
+    "login_btn": "تسجيل الدخول",
+    "login_failed": "فشل تسجيل الدخول. يرجى التحقق من بيانات الاعتماد الخاصة بك.",
+    "forgot_password": "هل نسيت كلمة المرور؟",
+    "create_account": "إنشاء حساب",
+    "close": "إغلاق"
+},
+"SignUp": {
+  "title": "إنشاء حساب",
+  "name_label": "اسم المستخدم",
+  "name_placeholder": "أدخل اسمك الكامل",
+  "name_required": "الاسم مطلوب",
+  "email_label": "البريد الإلكتروني",
+  "email_placeholder": "أدخل بريدك الإلكتروني",
+  "email_required": "البريد الإلكتروني مطلوب",
+  "email_invalid": "تنسيق البريد الإلكتروني غير صالح",
+  "mobile_label": "رقم الجوال",
+  "mobile_placeholder": "أدخل رقم جوالك",
+  "mobile_required": "رقم الجوال مطلوب",
+  "mobile_invalid": "أدخل رقمًا مكونًا من 10 أرقام",
+   "role_label": "نوع المستخدم",
+  "role_required": "الدور مطلوب",
+  "role_options": {
+    "select": "اختر دورك",
+    "ngo": "جمعية خيرية",
+    "donar": "متبرع"
+  },
+  "password_label": "كلمة المرور",
+  "password_placeholder": "أدخل كلمة المرور",
+  "password_required": "كلمة المرور مطلوبة",
+  "password_invalid": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل",
+  "confirm_password_label": "تأكيد كلمة المرور",
+  "confirm_password_placeholder": "أكد كلمة المرور",
+  "confirm_password_required": "يرجى تأكيد كلمة المرور",
+  "confirm_password_not_match": "كلمتا المرور غير متطابقتين",
+  "signup_btn": "إنشاء حساب",
+  "signup_success": "تم إنشاء الحساب بنجاح!",
+  "redirect_to_login": "يتم الآن تحويلك إلى صفحة تسجيل الدخول..."
+},
+"ForgotPassword": {
+  "title": "نسيت كلمة المرور",
+  "email_label": "البريد الإلكتروني",
+  "email_placeholder": "أدخل بريدك الإلكتروني",
+  "email_required": "البريد الإلكتروني مطلوب",
+  "email_invalid": "تنسيق البريد الإلكتروني غير صالح",
+  "password_label": "كلمة المرور الجديدة",
+  "password_placeholder": "أدخل كلمة المرور الجديدة",
+  "password_required": "كلمة المرور مطلوبة",
+  "password_invalid": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل",
+  "confirm_password_label": "تأكيد كلمة المرور",
+  "confirm_password_placeholder": "أكد كلمة المرور",
+  "confirm_password_required": "يرجى تأكيد كلمة المرور",
+  "confirm_password_not_match": "كلمتا المرور غير متطابقتين",
+  "reset_btn": "إعادة تعيين كلمة المرور"
+},
+"Navbar": {
+  "logout": "تسجيل الخروج"
+},
+"SideBarNav": {
+  "logout": "تسجيل الخروج"
+},
+  "RegisterNGOPage": {
+  "title": "سجل منظمتك غير الحكومية",
+  "name_label": "اسم المنظمة",
+  "name_placeholder": "أدخل اسم المنظمة",
+  "name_required": "اسم المنظمة مطلوب",
+  "acronym": "الاختصار",
+  "acronym_placeholder": "أدخل اختصار المنظمة",
+  "acronym_required": "الاختصار مطلوب",
+  "mobile_number_label": "رقم الهاتف",
+  "mobile_number_placeholder": "أدخل رقم هاتف المنظمة",
+  "mobile_number_required": "رقم الهاتف مطلوب",
+  "mobile_number_invalid": "أدخل رقمًا مكونًا من 10 أرقام",
+  "type_lable": "نوع المنظمة",
+  "type_required": "نوع المنظمة مطلوب",
+  "type_options": {
+    "select": "اختر نوع المنظمة",
+    "education": "التعليم",
+    "healthcare": "الرعاية الصحية",
+    "environment": "البيئة",
+    "community_development": "تنمية المجتمع"
+  },
+  "activity_label": "نوع النشاط",
+  "activity_required": "النشاط مطلوب",
+  "activity_options": {
+    "select": "اختر نوع النشاط",
+    "education": "التعليم",
+    "healthcare": "الرعاية الصحية",
+    "environment": "البيئة",
+    "poverty_relief": "مساعدة الفقراء",
+    "animal_welfare": "رعاية الحيوان"
+  },
+  "type_other": "أخرى",
+  "ngo_webite": "رابط موقع المنظمة",
+  "website_placeholder": "أدخل رابط موقع المنظمة",
+  "website_required": "رابط الموقع مطلوب",
+  "social_media": "صفحة التواصل الاجتماعي",
+  "social_media_placeholder": "أدخل رابط صفحة إنستغرام أو فيسبوك",
+  "social_media_required": "رابط صفحة إنستغرام مطلوب",
+  "city_label": "المدينة",
+  "city_placeholder": "أدخل مدينة المنظمة",
+  "city_required": "المدينة مطلوبة",
+  "submit_btn": "إرسال",
+  "success_message": "تم تسجيل المنظمة بنجاح!",
+  "error_message": "فشل تسجيل المنظمة. يرجى المحاولة مرة أخرى."
+
+
+  }
+
+}
